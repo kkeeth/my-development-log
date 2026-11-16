@@ -161,6 +161,7 @@
         - [HTTPSの鍵マークをクリックすると証明書が見れる](PODCASTS/WEB小噺/Season5/https-lock-icon-certificate-story.md)
         - [Next.js の待ち時間にキレて JS ランタイムを自作した話](PODCASTS/WEB小噺/Season5/nodejs-to-bun.md)
         - [PayPalはPalmPilotの暗号化ソフトから始まった](PODCASTS/WEB小噺/Season5/paypal-started-as-palmpilot-crypto.md)
+        - [番外編：ポッドキャストスターアワード2026 感想会](PODCASTS/WEB小噺/Season5/podcast-star-award-2026-review.md)
         - [ボツになった番組名，全部話します](PODCASTS/WEB小噺/Season5/podcast-name-rejected-candidates.md)
         - [GitHubの草，なぜ「連続記録」をやめたのか](PODCASTS/WEB小噺/Season5/why-github-stopped-counting-streaks.md)
         - [JavaScriptの「[] + []」が空文字になる理由](PODCASTS/WEB小噺/Season5/why-js-array-plus-array-is-empty-string.md)
