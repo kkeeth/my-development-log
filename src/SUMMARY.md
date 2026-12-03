@@ -185,8 +185,10 @@
         - [axiosにまた脆弱性 ── ヘッダインジェクションでクラウドのメタデータが抜かれる話（CVE-2026-40175）](PODCASTS/WEB小噺/Season5/archived/axios-cve-2026-40175-header-injection.md)
         - [GitHub Copilot Code Review の誤検知が多い理由](PODCASTS/WEB小噺/Season5/archived/weekpoint_about_copilot.md)
   - すきより
-    - [好きな漫画「数学教師もげきはじめの考察」](PODCASTS/すきより/mogeki_hajime.md)
-    - [デリック・ローズ選手の魅力](PODCASTS/すきより/delick_rose.md)
+    - 配信済み
+      - [好きな漫画「数学教師もげきはじめの考察」](PODCASTS/すきより/published/mogeki_hajime.md)
+      - [デリック・ローズ選手の魅力](PODCASTS/すきより/published/delick_rose.md)
+      - [AIR・Laika Came Back・車谷浩司氏の魅力を語る](PODCASTS/すきより/published/artist_air_kurumatani.md)
   - 余談ですが
     - [世界最古の企業「金剛組」](PODCASTS/余談ですが/most_old_company.md)
   - 声日記
