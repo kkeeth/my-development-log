@@ -19,7 +19,9 @@ description: ポッドキャスト「雨宿りとWEBの小噺」の台本を執�
 - `src/PODCASTS/WEB小噺/SHOW_RULES.md` を読む（フォーマット・文体・尺・定型文）
 - ネタと調査結果を用意する．無ければ `podcast-research` skill を先に回す
 - ネタ帳は配信管理スプレッドシートの **「企画ストック（雨宿り）」** タブ．
-  そこから採る場合は `メモ` 列の調査メモとソースも回収する
+  そこから採る場合は `メモ` 列の調査メモとソースも回収する．
+  Google Sheets 連携の `get_values` で `企画ストック（雨宿り）!A1:F200` を読む
+  （spreadsheetId は `podcast-publish-log` skill に記録）．連携が無い手元の環境では次でもよい
 
 ```bash
 python3 .claude/skills/podcast-publish-log/scripts/sheets.py rows --tab "企画ストック（雨宿り）" --max 60
