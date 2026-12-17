@@ -158,6 +158,7 @@
     - Season5
       - 未配信
         - [Bootstrapは週末プロジェクトだった](PODCASTS/WEB小噺/Season5/bootstrap-was-a-weekend-project.md)
+        - [7年目の番組に，1.0は付けられない](PODCASTS/WEB小噺/Season5/podcast-versioning-semver-calver.md)
         - [CSSのカスケードは「滝」じゃなくて「階段状の滝」だった](PODCASTS/WEB小噺/Season5/css-cascade-staircase-waterfall.md)
         - [AIがいても，僕はコードで絵を描く](PODCASTS/WEB小噺/Season5/creative-coding-with-coding-agents.md)
         - [番組名を41回目で変えたWebディレクター](PODCASTS/WEB小噺/Season5/guest-kaneko-web-director.md)
