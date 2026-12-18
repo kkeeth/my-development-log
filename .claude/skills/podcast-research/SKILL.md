@@ -32,6 +32,9 @@ description: ポッドキャスト「雨宿りとWEBの小噺」の配信ネタ�
 
 **配信管理スプレッドシートの「企画ストック（雨宿り）」タブも必ず確認する**．
 既にストックされているネタを重複して提案しないため．
+Google Sheets 連携の `get_values` で `企画ストック（雨宿り）!A1:F200` を読む
+（spreadsheetId と使い方は `podcast-publish-log` skill の「① Google Sheets 連携の使い方」）．
+連携が無い手元の環境では次でもよい：
 
 ```bash
 python3 .claude/skills/podcast-publish-log/scripts/sheets.py rows --tab "企画ストック（雨宿り）" --max 60
@@ -70,7 +73,11 @@ python3 .claude/skills/podcast-publish-log/scripts/sheets.py rows --tab "企画�
 **保存先の本命は配信管理スプレッドシートの企画ストックシート**である．
 ローカルファイルに溜めると，デスクトップアプリ側の管理と二重になる．
 
-候補ごとに 1 行追記する（**書き込み前に内容を提示して承認を得る**）．
+候補ごとに 1 行追記する．**追記は確認なしでよい**（2026-12-11 本人）．
+消す・変えるときは本人から言う取り決めなので，追記したら何を書いたかを報告する．
+
+Google Sheets 連携で書く．手順は `podcast-publish-log` skill の「例：企画ストック（雨宿り）に 1 行足す」．
+`No.` 列は数式なので値を書かない．連携が無い手元の環境では次でもよい：
 
 ```bash
 python3 .claude/skills/podcast-publish-log/scripts/sheets.py append \
@@ -78,7 +85,8 @@ python3 .claude/skills/podcast-publish-log/scripts/sheets.py append \
   --fields '{"カテゴリ":"...","タイトル案":"...","メモ":"核となる事実 / 話の流れ / 📎 ソース"}'
 ```
 
-- `使用/ボツ` は空のまま（台本化した時点で `update-stock --usage 使用` に倒す）
+- `使用/ボツ` は空のまま（台本化した時点で `使用予定` に倒す）
+- `カテゴリ` はなるべく既存の語彙（`名前の由来` / `失敗から成功` / `開発者の習慣` / `小さな発見`）から選ぶ
 - `メモ` にはソース URL まで入れる．後でリサーチをやり直さずに済む
 - 採用しなかった候補も入れておく．次回のリサーチ資産になる
 
