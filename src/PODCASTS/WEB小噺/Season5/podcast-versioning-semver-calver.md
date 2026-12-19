@@ -90,7 +90,77 @@
 
 ## 📣 配信メタ
 
-（podcast-meta skill で生成する）
+### タイトル
+
+◯. 7年目の番組に，1.0は付けられない
+
+（別案：◯. この番組は毎回バグ修正を配信している ／ ◯. GitHub創業者の決まりで番組を数える）
+
+### 概要欄
+
+この番組は，裏では「シーズン5の第何話」という形で番号を管理しています．手元のメモには「5の20」のように書いてあって，エンジニア向けの番組なのに，数え方はテレビドラマと同じでした．
+
+第◯回は，この番組の番号の付け方についてお話しました！これは，番組の各回に付けている番号と，ライブラリのバージョン番号のルールと，7年目なのに 1.0 からやり直せない事情の話です．是非お聴きください💁
+
+【今回の内容】
+
+- セマンティック バージョニング（SemVer）：GitHub の共同創業者トム・プレストン＝ワーナーさんがまとめた，数字の上げ方に意味を持たせるバージョン番号のルール
+- カレンダー バージョニング（CalVer）：2016年にマフムード・ハシェミさんが名前を付けて整理した，日付をそのまま番号にするやり方
+- ドナルド・クヌース：TeX のバージョンを円周率に近づけていき，最後は残ったバグをすべて仕様にすると書いた人
+
+【参考リンク】
+
+- Tom Preston-Werner「Semantic Versioning 2.0.0」semver.org. https://semver.org/spec/v2.0.0.html
+- Phil Haack（2013）「SemVer 2.0 Released」haacked.com. https://haacked.com/archive/2013/06/18/semver-2-0-released.aspx/
+- Mahmoud Hashemi「Calendar Versioning」calver.org. https://calver.org/
+- Donald E. Knuth（1990）「The future of TeX and METAFONT」TUGboat 11(4). https://tug.org/TUGboat/tb11-4/tb30knut.pdf
+- Donald E. Knuth（2021）「The TeX tuneup of 2021」TUGboat 42(1). https://tug.org/TUGboat/tb42-1/tb130knuth-tuneup21.pdf
+
+ではでは(=ﾟωﾟ)ﾉ
+
+ーーーーー
+
+【📣宣伝📣】
+
+- [{告知タイトル}]({URL})
+
+ーーーーー
+
+【📧 コンタクト】
+
+- おたよりフォーム: https://forms.gle/utkE7JBKSReSdArPA
+- 公式𝕏: https://x.com/kuwahara_jsri
+
+### X 投稿
+
+#### 告知ポスト
+
+／
+📣「雨宿りとWEBの小噺」Season 5-◯ 更新！
+　　7年目の番組に，1.0は付けられない
+＼
+
+7年続けた番組を，来年 1.0 からやり直す．それは「実はこれまでずっとベータ版でした」と告白するようなものです．番組の各回の番号を，ライブラリのバージョン番号のルールで本気で付け直しました❗️
+
+↓リンクから是非お聴きください💁
+
+#web小噺 #webこばなし
+
+#### リプライポスト
+
+お好きなプラットフォームをお選びください❗️
+
+🟢 Spotify
+{Spotify}
+
+🔴 YouTube
+{YouTube}
+
+🟣 Apple Podcasts
+{Apple}
+
+⚪️ LISTEN
+{LISTEN}
 
 ## 📚 参考情報
 
