@@ -63,12 +63,15 @@
 
 📎 https://semver.org/
 📎 https://semver.org/spec/v2.0.0.html
+📎 https://semver.org/spec/v1.0.0.html
 📎 https://haacked.com/archive/2013/06/18/semver-2-0-released.aspx/
 📎 https://calver.org/
 📎 https://calver.org/about.html
+📎 https://calver.org/users.html
 📎 https://github.com/mahmoud/calver
 📎 https://en.wikipedia.org/wiki/TeX
 📎 https://tug.org/TUGboat/tb11-4/tb30knut.pdf
+📎 https://tug.org/TUGboat/tb42-1/tb130knuth-tuneup21.pdf
 
 ### エンディング
 
@@ -93,11 +96,14 @@
 
 - SemVer の仕様の作者は Tom Preston-Werner（Gravatar の作者，GitHub の共同創業者）．semver.org の記載
 - 仕様の冒頭で「dependency hell」を，version lock と version promiscuity によって安全に前へ進めなくなる場所，と定義している
-- SemVer 2.0.0 は 2013年（Phil Haack の 2013-06-18 のブログで公開を告知）
-- CalVer は 2016年に Mahmoud Hashemi が calver.org で公開した．Ubuntu は YY.MM 形式（24.04 は 2024年4月）
-- TeX のバージョンは修正のたびに π の桁が増える（3.141592653，2021年）．METAFONT は e に近づく
+- SemVer 2.0.0 は 2013年（Phil Haack の 2013-06-18 のブログで公開を告知）．2.0.0 への改訂は Haack が中心になってまとめた
+- CalVer は 2016年に Mahmoud Hashemi が calver.org で公開した．Ubuntu は YY.MM 形式（24.04 は 2024年4月）．calver.org の Users ページでは YY.0M.MICRO と書かれている
+- TeX のバージョンは修正のたびに π の桁が増える（3.141592653，2021年1月の改訂．TUGboat 42-1）．METAFONT は e に近づく（2.71828182）
 - Knuth は 1990年の文章で，自分の死後に最終版を π と e にし，残ったバグはすべて「仕様」にすると書いている（TUGboat 11-4）
 - 「来年で7年目」は本人の申告（2026-12-17）
+- ファクトチェック（2026-12-19）：上の作者・年・TeX と METAFONT の版・Knuth の1990年の文章は，検索結果に出た一次情報の要約と照合して食い違いなし．semver.org・calver.org・tug.org・Wikipedia はこの環境から開けず，原文は未読
+- 「来年は令和9年」は計算で確認（2019年が令和元年なので 2027年は令和9年）
+- 未検証：「今いちばん広く使われているのは SemVer」，「マイナーが上がったらパッチは 0 に戻す」，「TeX は数学や物理の論文では定番」
 
 ## 🎙️ 収録メモ
 
