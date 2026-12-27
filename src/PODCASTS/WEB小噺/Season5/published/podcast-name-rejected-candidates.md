@@ -1,6 +1,6 @@
 # ボツになった番組名，全部話します
 
-> **配信URL**：（配信済みになったら記入）
+> **配信URL**：https://open.spotify.com/episode/4XiFRbaUJebkLNNzeO9LUH
 
 ## 台本
 
