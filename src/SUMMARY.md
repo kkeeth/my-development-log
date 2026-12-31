@@ -176,6 +176,7 @@
         - [GitHubの草，なぜ「連続記録」をやめたのか](PODCASTS/WEB小噺/Season5/why-github-stopped-counting-streaks.md)
         - [JavaScriptの「[] + []」が空文字になる理由](PODCASTS/WEB小噺/Season5/why-js-array-plus-array-is-empty-string.md)
         - [VS Codeのアイコンは無限大記号∞がモチーフ](PODCASTS/WEB小噺/Season5/why-vs-code-icon-is-an-infinity-symbol.md)
+        - [年52本のはずが，24本でした](PODCASTS/WEB小噺/Season5/year-2026-in-review.md)
       - 配信済み
         - [404 Not Found の誕生秘話](PODCASTS/WEB小噺/Season5/published/404_notfound.md)
         - [2027年以降，手で書かなくなった僕らはもっと学ぶことになりそうだ](PODCASTS/WEB小噺/Season5/published/after-hand-coding-engineers-keep-learning.md)
